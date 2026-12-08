@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Labs\\Exceptions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8FC8F-4151-4C20-8E50-C39471E55EA2}|Exceptions\\Exceptions.csproj|d:\\labs\\exceptions\\exceptions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8FC8F-4151-4C20-8E50-C39471E55EA2}|Exceptions\\Exceptions.csproj|solutionrelative:exceptions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8FC8F-4151-4C20-8E50-C39471E55EA2}|Exceptions\\Exceptions.csproj|d:\\labs\\exceptions\\exceptions\\file_worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8FC8F-4151-4C20-8E50-C39471E55EA2}|Exceptions\\Exceptions.csproj|solutionrelative:exceptions\\file_worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8FC8F-4151-4C20-8E50-C39471E55EA2}|Exceptions\\Exceptions.csproj|d:\\labs\\exceptions\\exceptions\\myfrac\\fracexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8FC8F-4151-4C20-8E50-C39471E55EA2}|Exceptions\\Exceptions.csproj|solutionrelative:exceptions\\myfrac\\fracexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EF8FC8F-4151-4C20-8E50-C39471E55EA2}|Exceptions\\Exceptions.csproj|d:\\labs\\exceptions\\exceptions\\myfrac\\fraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EF8FC8F-4151-4C20-8E50-C39471E55EA2}|Exceptions\\Exceptions.csproj|solutionrelative:exceptions\\myfrac\\fraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1550,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "File_Worker.cs",
+              "DocumentMoniker": "D:\\Labs\\Exceptions\\Exceptions\\File_Worker.cs",
+              "RelativeDocumentMoniker": "Exceptions\\File_Worker.cs",
+              "ToolTip": "D:\\Labs\\Exceptions\\Exceptions\\File_Worker.cs",
+              "RelativeToolTip": "Exceptions\\File_Worker.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAAEsAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:20:36.225Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FracExceptions.cs",
+              "DocumentMoniker": "D:\\Labs\\Exceptions\\Exceptions\\MyFrac\\FracExceptions.cs",
+              "RelativeDocumentMoniker": "Exceptions\\MyFrac\\FracExceptions.cs",
+              "ToolTip": "D:\\Labs\\Exceptions\\Exceptions\\MyFrac\\FracExceptions.cs",
+              "RelativeToolTip": "Exceptions\\MyFrac\\FracExceptions.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:42:32.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Fraction.cs",
+              "DocumentMoniker": "D:\\Labs\\Exceptions\\Exceptions\\MyFrac\\Fraction.cs",
+              "RelativeDocumentMoniker": "Exceptions\\MyFrac\\Fraction.cs",
+              "ToolTip": "D:\\Labs\\Exceptions\\Exceptions\\MyFrac\\Fraction.cs",
+              "RelativeToolTip": "Exceptions\\MyFrac\\Fraction.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T03:36:53.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Labs\\Exceptions\\Exceptions\\Program.cs",
+              "RelativeDocumentMoniker": "Exceptions\\Program.cs",
+              "ToolTip": "D:\\Labs\\Exceptions\\Exceptions\\Program.cs",
+              "RelativeToolTip": "Exceptions\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:07:41.997Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 371,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

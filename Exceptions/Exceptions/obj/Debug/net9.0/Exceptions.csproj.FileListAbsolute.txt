@@ -1,0 +1,15 @@
+D:\Labs\Exceptions\Exceptions\bin\Debug\net9.0\Exceptions.exe
+D:\Labs\Exceptions\Exceptions\bin\Debug\net9.0\Exceptions.deps.json
+D:\Labs\Exceptions\Exceptions\bin\Debug\net9.0\Exceptions.runtimeconfig.json
+D:\Labs\Exceptions\Exceptions\bin\Debug\net9.0\Exceptions.dll
+D:\Labs\Exceptions\Exceptions\bin\Debug\net9.0\Exceptions.pdb
+D:\Labs\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.GeneratedMSBuildEditorConfig.editorconfig
+D:\Labs\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.AssemblyInfoInputs.cache
+D:\Labs\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.AssemblyInfo.cs
+D:\Labs\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.csproj.CoreCompileInputs.cache
+D:\Labs\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.sourcelink.json
+D:\Labs\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.dll
+D:\Labs\Exceptions\Exceptions\obj\Debug\net9.0\refint\Exceptions.dll
+D:\Labs\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.pdb
+D:\Labs\Exceptions\Exceptions\obj\Debug\net9.0\Exceptions.genruntimeconfig.cache
+D:\Labs\Exceptions\Exceptions\obj\Debug\net9.0\ref\Exceptions.dll
